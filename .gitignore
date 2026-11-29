@@ -1,0 +1,8 @@
+# Only the mod itself is published: sources, resources, license and readme.
+/*
+!/src/
+!/resources/
+!/COPYING
+!/COPYING.LESSER
+!/README.md
+!/.gitignore

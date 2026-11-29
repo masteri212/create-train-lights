@@ -1,0 +1,50 @@
+{
+ "variants": {
+  "facing=north,lit=true": {
+   "model": "trainlights:block/flat_headlight_on"
+  },
+  "facing=east,lit=true": {
+   "model": "trainlights:block/flat_headlight_on",
+   "y": 90
+  },
+  "facing=south,lit=true": {
+   "model": "trainlights:block/flat_headlight_on",
+   "y": 180
+  },
+  "facing=west,lit=true": {
+   "model": "trainlights:block/flat_headlight_on",
+   "y": 270
+  },
+  "facing=up,lit=true": {
+   "model": "trainlights:block/flat_headlight_on",
+   "x": 270
+  },
+  "facing=down,lit=true": {
+   "model": "trainlights:block/flat_headlight_on",
+   "x": 90
+  },
+  "facing=north,lit=false": {
+   "model": "trainlights:block/flat_headlight_off"
+  },
+  "facing=east,lit=false": {
+   "model": "trainlights:block/flat_headlight_off",
+   "y": 90
+  },
+  "facing=south,lit=false": {
+   "model": "trainlights:block/flat_headlight_off",
+   "y": 180
+  },
+  "facing=west,lit=false": {
+   "model": "trainlights:block/flat_headlight_off",
+   "y": 270
+  },
+  "facing=up,lit=false": {
+   "model": "trainlights:block/flat_headlight_off",
+   "x": 270
+  },
+  "facing=down,lit=false": {
+   "model": "trainlights:block/flat_headlight_off",
+   "x": 90
+  }
+ }
+}

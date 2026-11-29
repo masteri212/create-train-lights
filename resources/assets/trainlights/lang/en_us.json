@@ -1,0 +1,13 @@
+{
+  "itemGroup.trainlights": "Create: Train Lights",
+  "screen.trainlights.settings": "Train Lamp Settings",
+  "block.trainlights.train_headlight": "Train Headlight",
+  "block.trainlights.train_tail_light": "Train Tail Light",
+  "block.trainlights.train_marker_light": "Train Marker Light",
+  "block.trainlights.lantern_headlight": "Lantern Headlight",
+  "block.trainlights.lantern_tail_light": "Lantern Tail Light",
+  "block.trainlights.lantern_marker_light": "Lantern Marker Light",
+  "block.trainlights.flat_headlight": "Flat Headlight",
+  "block.trainlights.flat_tail_light": "Flat Tail Light",
+  "block.trainlights.flat_marker_light": "Flat Marker Light"
+}

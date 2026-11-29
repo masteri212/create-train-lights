@@ -1,0 +1,7 @@
+{
+  "parent": "trainlights:block/style_flat_off",
+  "textures": {
+    "case": "create:block/copycat_base",
+    "lens": "trainlights:block/lens_round_marker_light_off"
+  }
+}

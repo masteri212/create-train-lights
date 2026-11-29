@@ -1,0 +1,7 @@
+{
+  "parent": "trainlights:block/style_lantern_off",
+  "textures": {
+    "case": "create:block/copycat_base",
+    "lens": "trainlights:block/lens_square_tail_light_off"
+  }
+}

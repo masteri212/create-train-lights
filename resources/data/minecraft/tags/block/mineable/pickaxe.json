@@ -1,0 +1,13 @@
+{
+  "values": [
+    "trainlights:train_headlight",
+    "trainlights:train_tail_light",
+    "trainlights:train_marker_light",
+    "trainlights:lantern_headlight",
+    "trainlights:lantern_tail_light",
+    "trainlights:lantern_marker_light",
+    "trainlights:flat_headlight",
+    "trainlights:flat_tail_light",
+    "trainlights:flat_marker_light"
+  ]
+}

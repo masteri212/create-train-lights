@@ -1,0 +1,49 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "LGPL-3.0-only"
+issueTrackerURL = "https://github.com/masteri212/create-train-lights/issues"
+
+[[mods]]
+modId = "trainlights"
+version = "1.0.0"
+displayName = "Create: Train Lights"
+authors = "masteri212"
+displayURL = "https://github.com/masteri212/create-train-lights"
+description = '''Create copycat train headlights, tail lights and marker lamps in three styles that cast real spotlights
+with block occlusion. Follows moving Create trains and Sable ships, has per-lamp settings and night mode,
+and lights Distant Horizons terrain far away.'''
+
+[[dependencies.trainlights]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.trainlights]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.trainlights]]
+modId = "create"
+type = "required"
+versionRange = "[6.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.trainlights]]
+modId = "distanthorizons"
+type = "optional"
+versionRange = "*"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.trainlights]]
+modId = "sablecompanion"
+type = "required"
+versionRange = "[1.6.0,)"
+ordering = "NONE"
+side = "BOTH"
